@@ -1,4 +1,4 @@
-# Zomato Operational Performance Analytics
+# Zomato Operational Performance Analytics 
 
 ## Project Overview
 Analyzed Zomato restaurant and operational data in a 6-member team to solve 9 core business tasks, evaluate performance trends, and track key operational KPIs across multiple analytical tools.
