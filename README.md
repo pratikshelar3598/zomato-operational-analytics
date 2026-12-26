@@ -1,22 +1,28 @@
 # Zomato Operational Performance Analytics
 
 ## Project Overview
-Analyzed Zomato restaurant and operational data to evaluate performance trends, customer/restaurant metrics, and key operational KPIs across multiple analytical tools.
+Analyzed Zomato restaurant and operational data in a 6-member team to solve 9 core business tasks, evaluate performance trends, and track key operational KPIs across multiple analytical tools.
 
 ## Tools & Technologies
-- *Database & Querying:* SQL
-- *Spreadsheet Analysis:* Microsoft Excel
-- *Data Visualization:* Power BI, Tableau
-- *Presentation:* PowerPoint
+* *Database & Querying:* MySQL
+* *Spreadsheet Analysis:* Microsoft Excel
+* *Data Visualization:* Power BI, Tableau
+* *Presentation:* PowerPoint
+* *AI Workflow Assistant:* Google Gemini
 
 ## Key Highlights & Work Done
-- Cleaned, structured, and queried restaurant dataset using SQL and Excel.
-- Built interactive dashboards in Power BI and Tableau to track operational metrics and KPIs.
-- Summarized key insights and business takeaways for presentation.
+* Cleaned, structured, and queried the restaurant dataset using SQL and Excel across 9 business tasks.
+* Built interactive dashboards in Power BI, Tableau, and Excel to track operational metrics and cross-verify data accuracy.
+* Summarized key insights and business takeaways into a final presentation.
+
+## How I Used AI (Google Gemini)
+* *Step-by-Step Workflow & Visuals:* Used Google Gemini as a co-pilot to guide the analysis workflow, select appropriate chart types, and configure dashboard formatting.
+* *DAX Calculations:* Generated complex DAX calculated fields and measures with Gemini's assistance.
+* *Manual Verification & Debugging:* Cross-checked all AI-generated DAX formulas and chart metrics against raw Excel and SQL outputs, manually fixing filter context issues to ensure 100% accuracy.
 
 ## Files Included
-- sql_queries.sql – SQL queries and data analysis scripts
-- zomato_analysis.xlsx – Excel data cleaning, analysis, and dashboard
-- zomato_dashboard.pbix – Power BI interactive dashboard
-- zomato_dashboard.twbx – Tableau packaged dashboard
-- zomato_presentation.pptx – Project summary presentation
+* ZOMATO_ANALYSIS_MYSQL.sql – SQL queries for the 9 business analysis tasks
+* ZOMATO_PROJECT_DASHBOARD.xlsx – Excel data cleaning, analysis, and dashboard
+* Zomato_Analysis.pbix – Power BI interactive dashboard
+* Zomato_Analysis_Tableau.twbx – Tableau packaged dashboard
+* Zomato_Data_Analysis.pptx – Project summary presentation
