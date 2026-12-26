@@ -20,6 +20,19 @@ Analyzed Zomato restaurant and operational data in a 6-member team to solve 9 co
 * *DAX Calculations:* Generated complex DAX calculated fields and measures with Gemini's assistance.
 * *Manual Verification & Debugging:* Cross-checked all AI-generated DAX formulas and chart metrics against raw Excel and SQL outputs, manually fixing filter context issues to ensure 100% accuracy.
 
+## Dashboards & Insights Preview
+### Power BI Dashboard
+![Power BI Dashboard](PowerBi.png)
+
+### Tableau Dashboard
+![Tableau Dashboard](Tableua.png)
+
+### Excel Dashboard
+![Excel Dashboard](Excel.png)
+
+### Key Business Insights
+![Key Insights](Insights.png)
+
 ## Files Included
 * ZOMATO_ANALYSIS_MYSQL.sql – SQL queries for the 9 business analysis tasks
 * ZOMATO_PROJECT_DASHBOARD.xlsx – Excel data cleaning, analysis, and dashboard
